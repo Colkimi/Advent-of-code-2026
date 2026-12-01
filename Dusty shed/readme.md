@@ -1,7 +1,7 @@
-#  Advent of Code 2026 - Day 1: Dusty Shed
+# Day 1: Dusty Shed
 
 Day 1 of [Advent of Code 2026](https://adventofcode.com/2026/day/1), 
-Solution in **TypeScript**.
+solution of course in **TypeScript**.
 
 ##  Problem Overview
 
@@ -16,7 +16,7 @@ Identify the three IDs that appear most frequently in the input list and multipl
 
 Using the same input, identify the three IDs that appear least frequently and multiply them together.
 
-## 🛠️ Implementation
+## Implementation
 
 ### Technologies
 - TypeScript
@@ -34,9 +34,11 @@ Using the same input, identify the three IDs that appear least frequently and mu
 The only difference between the two parts is the sorting direction.
 
 ## Complexity
-**Time complexity:
+Time complexity:
+
 `O(n + k log k)` k being number of unique IDs
 
-**Space complexity:
+Space complexity:
+
 `O(n + k)`
 
