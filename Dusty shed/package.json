@@ -1,0 +1,12 @@
+{
+	"devDependencies": {
+		"@types/node": "^26.6.11",
+		"typescript": "^7.0.2"
+	},
+	"scripts": {
+		"build": "tsc",
+		"dev": "tsc --watch",
+		"start": "node dist/solution.js"
+		},
+	"type": "module"
+}
